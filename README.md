@@ -27,4 +27,4 @@ Takes a few seconds. Paths are relative to the script, and the one random step (
 - 9 `work_mode` values were written as `On-site` / `Hybrid` / `Remote`; standardised to `on_site` / `hybrid` / `remote`.
 - 15 blank `source` values set to `unknown`. Kept in totals, left out of the source ranking (0 hires among them).
 - Checked, no change needed: dates all within Jul–Sep 2026, steps 0–4, no negative stipends or reply times, hired ⇒ interviewed ⇒ shortlisted, every shortlisted row has a reply time.
-- Flagged and kept: 5 replies of 20–32 days (all unpaid; medians used); 74 shortlisted applicants who had not finished all 4 steps.
+- Flagged and kept: 5 replies of 20–32 days (all unpaid; medians used); 74 shortlisted applicants who had not finished all 4 steps
