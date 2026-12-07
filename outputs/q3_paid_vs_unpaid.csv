@@ -1,0 +1,3 @@
+group,applications,replied,no_reply,no_reply_pct,median_days,mean_days,p75_days,p90_days,max_days,replied_within_3d_pct_of_all,replied_within_7d_pct_of_all
+paid (stipend > 0),734,638,96,13.1,3.0,3.22,4.0,6.0,14.0,56.0,83.7
+unpaid (stipend = 0),466,328,138,29.6,7.0,7.62,10.0,14.0,32.0,10.7,41.0

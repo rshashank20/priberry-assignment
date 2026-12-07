@@ -1,0 +1,16 @@
+split_by,group,paid_median,unpaid_median,paid_noreply_pct,unpaid_noreply_pct,n_paid,n_unpaid
+role_category,Data,3.0,6.0,6.8,27.9,133,86
+role_category,Design,3.0,7.0,13.2,17.2,91,58
+role_category,Finance,2.0,6.5,14.1,38.5,64,39
+role_category,Marketing,3.0,6.0,12.7,31.3,126,83
+role_category,Operations,3.0,6.0,15.5,32.7,84,55
+role_category,Software,3.0,7.0,15.7,31.0,236,145
+work_mode,hybrid,3.0,7.0,12.1,27.5,224,153
+work_mode,on_site,3.0,7.0,14.1,30.1,199,113
+work_mode,remote,3.0,6.0,13.2,31.0,311,200
+source,college,3.0,6.0,7.8,26.1,116,92
+source,email,3.0,7.5,7.8,36.8,103,57
+source,referral,2.5,7.0,10.5,28.9,76,45
+source,search,3.0,7.0,15.4,31.4,267,172
+source,social,3.0,6.0,18.5,26.3,162,95
+source,unknown,2.5,9.0,0.0,20.0,10,5
