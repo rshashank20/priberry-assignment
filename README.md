@@ -28,6 +28,3 @@ Takes a few seconds. Paths are relative to the script, and the one random step (
 - 15 blank `source` values set to `unknown`. Kept in totals, left out of the source ranking (0 hires among them).
 - Checked, no change needed: dates all within Jul–Sep 2026, steps 0–4, no negative stipends or reply times, hired ⇒ interviewed ⇒ shortlisted, every shortlisted row has a reply time.
 - Flagged and kept: 5 replies of 20–32 days (all unpaid; medians used); 74 shortlisted applicants who had not finished all 4 steps.
-
-## AI assistance
-`analysis.py`, the chart, this README and the first draft of the note were written with Claude (Anthropic's AI assistant). The numbers in the note were taken from the script's output (`outputs/results_summary.txt`) after running it, and the output was confirmed identical across two runs.
